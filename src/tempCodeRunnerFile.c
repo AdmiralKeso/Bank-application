@@ -1,0 +1,1 @@
+//gcc -o run src/main.c src/accountcreate.c src/login.c
